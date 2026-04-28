@@ -1,3 +1,7 @@
+2TAP on steam IS SHIT! DO NOT BUY THIS GAME
+2TAP on steam IS SHIT! DO NOT BUY THIS GAME
+2TAP on steam IS SHIT! DO NOT BUY THIS GAME 
+
 H1EMU Map Editor - Forgelight Plugin Enhanced Version
 Based on the secondary development of [ChrisHffm/Forgelight-Plugin], specifically designed for H1EMU server .zone file editing, facilitating developers to customize and modify game maps.
 
